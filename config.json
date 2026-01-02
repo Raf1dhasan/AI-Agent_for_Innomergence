@@ -1,0 +1,15 @@
+{
+  "AllowedHosts": "*",
+  "ConnectionStrings": {
+    "DefaultConnection": "Data Source=DESKTOP-JNNGMGP\\SQLEXPRESS;Initial Catalog=EOC;User ID=nodejs_user;Password=NodeJS123!@#;Trust Server Certificate=True"
+  },
+  "EmailSettings": {
+    "SmtpHost": "smtp.gmail.com",
+    "SmtpPort": "587",
+    "SmtpUser": "siyam420.s@gmail.com",
+    "SmtpPassword": "dakg sxei crjx xnct",
+    "FromEmail": "siyam420.s@gmail.com",
+    "FromName": "Innomergence Solutions"
+  }
+}
+
